@@ -1,0 +1,2 @@
+2722c207e7c2e4644868e87ceda11141b88fbc329223aeca877a98522ae2963e  Compact-Palette-1.0.0.zip
+d9377a9e978175dac328c71f7007c608bff5648529ee7aabadb2518a4d730ef3  Compact-Palette-Light-1.0.0.zip
